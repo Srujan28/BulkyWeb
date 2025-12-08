@@ -9,5 +9,8 @@ namespace BulkyWeb.Models
         [Required]
         public int Name { get; set; }
         public int DisplayOrder { get; set; }
+
+        public string AddedDate { get; set; }
+        public string Description { get; set; }
     }
 }
